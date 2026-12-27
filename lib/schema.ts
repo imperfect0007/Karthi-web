@@ -194,7 +194,7 @@ function offer(project: Project) {
   if (project.availability === "completed") {
     return { "@type": "Offer", url, availability: "https://schema.org/SoldOut", seller };
   }
-  if (project.price?.includes("2,650")) {
+  if (project.pricePerSqFt) {
     return {
       "@type": "Offer",
       url,
@@ -202,7 +202,7 @@ function offer(project: Project) {
       seller,
       priceSpecification: {
         "@type": "UnitPriceSpecification",
-        price: 2650,
+        price: project.pricePerSqFt,
         priceCurrency: "INR",
         unitText: "sq. ft.",
       },
@@ -273,6 +273,17 @@ export function projectIndex(items: Project[] = projects) {
       position: index + 1,
       name: project.name,
       url: `${origin}/projects/${project.slug}`,
+    })),
+  };
+}
+
+export function faqGraph(faqs: { question: string; answer: string }[]) {
+  return {
+    "@type": "FAQPage",
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.question,
+      acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
   };
 }

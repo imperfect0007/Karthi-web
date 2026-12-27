@@ -13,6 +13,7 @@ export type Project = {
   features: string[];
   nearby?: string[];
   price?: string;
+  pricePerSqFt?: number;
   priceNote?: string;
   plotSizes?: { width: number; depth: number }[];
   layoutPlan?: string;
@@ -196,6 +197,7 @@ export const projects: Project[] = [
       "Aunde Boshoku",
     ],
     price: "₹2,650 per sq. ft.",
+    pricePerSqFt: 2650,
     priceNote:
       "Rate printed in the project brochure. Ask the team for the current price, which plots are available and terms.",
     plotSizes: [

@@ -13,6 +13,7 @@ export function Footer() {
         </div>
         <div className="footer-links">
           <Link href="/projects">Projects</Link>
+          <Link href="/30x40-sites-in-mysore">Plot sizes</Link>
           <Link href="/gmcc">Greater Mysuru</Link>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>

@@ -7,6 +7,7 @@ import { company } from "@/lib/content";
 
 const links = [
   { href: "/projects", label: "Projects" },
+  { href: "/30x40-sites-in-mysore", label: "Plot sizes" },
   { href: "/gmcc", label: "GMCC" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },

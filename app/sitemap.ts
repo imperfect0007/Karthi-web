@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/", priority: 1, changeFrequency: "weekly" as const },
     { path: "/projects", priority: 0.9, changeFrequency: "weekly" as const },
     ...projects.map((project) => ({ path: `/projects/${project.slug}`, priority: 0.8, changeFrequency: "weekly" as const })),
+    { path: "/30x40-sites-in-mysore", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/gmcc", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/about", priority: 0.6, changeFrequency: "monthly" as const },
     { path: "/contact", priority: 0.6, changeFrequency: "monthly" as const },
