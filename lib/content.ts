@@ -35,6 +35,10 @@ export const company = {
   address: "CH16, 4th Main, 5th Cross, Saraswathipuram, Mysuru, Karnataka 570009",
   hours: "Monday–Saturday, 9:00 am–6:00 pm",
   maps: "https://www.google.com/maps/search/?api=1&query=Saraswathipuram+Mysuru+570009",
+  social: [
+    { name: "Instagram", url: "https://www.instagram.com/mysoreaptrealtyinfraprojects/" },
+    { name: "Facebook", url: "https://www.facebook.com/people/Mysore-Apt-Realty-Infra-Projects-Pvt-Ltd/61597270642295/" },
+  ],
 };
 
 export const mysoreKeywords = [
@@ -79,7 +83,7 @@ export const mysoreKeywords = [
   "plots near Mysore Airport",
   "plots near Mysuru Airport",
   "plots near Mysore Ring Road",
-  "plots in Hebya Mysore",
+  "plots in Hebbya Mysore",
   "sites in Kadakola Mysore",
   "plots in south Mysore",
   "real estate in Mysore",
@@ -87,16 +91,16 @@ export const mysoreKeywords = [
   "property for sale in Mysore",
   "real estate developers in Mysore",
   "container homes in Mysore",
-  "Madhubana Hebya",
+  "Madhubana Hebbya",
   "Madhubana Phase 3 Serenity",
   "Mysore Apt Realty",
 ];
 
 export const home = {
-  eyebrow: "Madhubana · Hebya, Mysuru",
+  eyebrow: "Madhubana · Hebbya, Mysuru",
   headline: "Own a piece of Mysuru’s future.",
   intro:
-    "Residential and villa plots in Mysore, at Hebya inside the Greater Mysuru boundary. A short drive from Mysuru Airport and the Ring Road, for a home or a clear-title holding.",
+    "Residential and villa plots in Mysore, at Hebbya inside the Greater Mysuru boundary. A short drive from Mysuru Airport and the Ring Road, for a home or a clear-title holding.",
 };
 
 export const stats = [
@@ -138,7 +142,7 @@ export const directors = [
     name: "Srinivas Bhashyam",
     role: "Director",
     experience: "31 years",
-    bio: "Sixteen years in information technology and fifteen years in land development and infrastructure.",
+    bio: "Sixteen years in information technology and fifteen years in land development and infrastructure. He has sold more than 3,500 sites over his career.",
   },
   {
     name: "Chandrashekar Sharma",
@@ -151,10 +155,10 @@ export const directors = [
 export const gmcc = {
   eyebrow: "Greater Mysuru",
   headline: "Inside the expanded city.",
-  lede: "GMCC — the Greater Mysuru City Corporation — is the widened municipal boundary of Mysuru. Peripheral places such as Kadakola and Hebya sit inside that boundary.",
+  lede: "GMCC — the Greater Mysuru City Corporation — is the widened municipal boundary of Mysuru. Peripheral places such as Kadakola and Hebbya sit inside that boundary.",
   body: "The expansion is meant to bring surrounding areas under city administration: roads, water, sanitation and planned growth, rather than leaving them outside the old municipal line. Madhubana is marketed within these GMCC limits. Confirm the current ward, approvals and civic status for the specific survey numbers before you buy.",
   points: [
-    "Hebya and Kadakola fall in the expanded Mysuru boundary described by the project team.",
+    "Hebbya and Kadakola fall in the expanded Mysuru boundary described by the project team.",
     "City-limit location is the practical point: access to planned roads and civic services as the periphery develops.",
     "The airport and Ring Road are the two distances buyers usually check first.",
     "Industry and colleges around Kadakola are why this corridor is drawing residents, not a slogan on a poster.",
@@ -168,13 +172,13 @@ export const projects: Project[] = [
     phase: "Phase 3",
     status: "Ongoing",
     availability: "available",
-    location: "Hebya, Mysuru",
+    location: "Hebbya, Mysuru",
     image: "/media/phase-3.jpg",
     imageAlt: "Internal road with young trees and landscaped verges at Madhubana Phase 3",
     summary:
-      "A gated community of villa plots at Hebya, with concrete roads, underground power and a sewage treatment plant.",
+      "A gated community of villa plots at Hebbya, with concrete roads, underground power and a sewage treatment plant.",
     description:
-      "Phase 3 is the new Madhubana release: villa plots in a gated layout at Hebya. The plan pairs a quiet residential setting with the services a plot needs before construction starts — roads, power, water and sewage.",
+      "Phase 3 is the new Madhubana release: villa plots in a gated layout at Hebbya. The plan pairs a quiet residential setting with the services a plot needs before construction starts — roads, power, water and sewage.",
     features: [
       "Gated community of villa plots",
       "Concrete internal roads",
@@ -194,9 +198,9 @@ export const projects: Project[] = [
     priceNote:
       "Rate printed in the project brochure. Ask the team for the current price, available plot sizes and terms.",
     video: "/media/site-film.mp4",
-    seoTitle: "Madhubana Phase 3 Serenity | Villa Plots in Hebya, Mysore",
+    seoTitle: "Madhubana Phase 3 Serenity | Villa Plots in Hebbya, Mysore",
     seoDescription:
-      "Gated villa plots for sale at Madhubana Phase 3, Hebya, Mysore. Near Mysuru Airport and Ring Road, with concrete roads, underground power and a sewage treatment plant.",
+      "Gated villa plots for sale at Madhubana Phase 3, Hebbya, Mysore. Near Mysuru Airport and Ring Road, with concrete roads, underground power and a sewage treatment plant.",
   },
   {
     slug: "madhubana-phase-2",
@@ -204,13 +208,13 @@ export const projects: Project[] = [
     phase: "Phase 2",
     status: "Sold out",
     availability: "completed",
-    location: "Hebya, Mysuru",
+    location: "Hebbya, Mysuru",
     image: "/media/phase-2.jpg",
-    imageAlt: "Aerial view of Madhubana Phase 2 at Hebya, with paved roads and marked plots",
+    imageAlt: "Aerial view of Madhubana Phase 2 at Hebbya, with paved roads and marked plots",
     summary:
-      "Residential plots at Hebya with a DTCP-approved layout. This phase is sold out.",
+      "Residential plots at Hebbya with a DTCP-approved layout. This phase is sold out.",
     description:
-      "Phase 2 at Hebya is sold out. It was a DTCP-approved layout in the Greater Mysuru City Corporation area, with parks, avenue planting, underground drainage and 30 ft and 40 ft roads. The sanctioned plan is still here if you want to see how the layout was drawn.",
+      "Phase 2 at Hebbya is sold out. It was a DTCP-approved layout in the Greater Mysuru City Corporation area, with parks, avenue planting, underground drainage and 30 ft and 40 ft roads. The sanctioned plan is still here if you want to see how the layout was drawn.",
     features: [
       "Clear-title plots",
       "Mostly 30×40 ft and 30×50 ft sites",
@@ -233,9 +237,9 @@ export const projects: Project[] = [
       { width: 30, depth: 50 },
     ],
     layoutPlan: "/media/phase-2-layout.png",
-    seoTitle: "Madhubana Phase 2 | Residential Plots in Hebya, Mysore",
+    seoTitle: "Madhubana Phase 2 | Residential Plots in Hebbya, Mysore",
     seoDescription:
-      "Madhubana Phase 2 at Hebya, Mysore is sold out. DTCP-approved residential plots near Mysuru Airport, Ring Road and Kadakola.",
+      "Madhubana Phase 2 at Hebbya, Mysore is sold out. DTCP-approved residential plots near Mysuru Airport, Ring Road and Kadakola.",
   },
   {
     slug: "madhubana-phase-1",
@@ -243,17 +247,17 @@ export const projects: Project[] = [
     phase: "Phase 1",
     status: "Sold out",
     availability: "completed",
-    location: "Hebya, Mysuru",
+    location: "Hebbya, Mysuru",
     image: "/media/phase-1.jpg",
     imageAlt: "Paved road, fencing and planted verge at the delivered Madhubana Phase 1 layout",
-    summary: "The first Madhubana layout at Hebya. Delivered, and sold out.",
+    summary: "The first Madhubana layout at Hebbya. Delivered, and sold out.",
     description:
-      "Phase 1 is the completed Madhubana layout at Hebya. It is the project the later phases follow: a DTCP-approved residential layout that has already been handed to buyers.",
+      "Phase 1 is the completed Madhubana layout at Hebbya. It is the project the later phases follow: a DTCP-approved residential layout that has already been handed to buyers.",
     features: ["Delivered to buyers", "DTCP approved", "Layout amenities in place", "Fully sold"],
-    nearby: ["Hebya, Mysuru", "Greater Mysuru City Corporation area"],
+    nearby: ["Hebbya, Mysuru", "Greater Mysuru City Corporation area"],
     seoTitle: "Madhubana Phase 1 | Completed Residential Layout in Mysore",
     seoDescription:
-      "Madhubana Phase 1 at Hebya, Mysuru is a completed, sold-out residential layout in Mysore with DTCP approval.",
+      "Madhubana Phase 1 at Hebbya, Mysuru is a completed, sold-out residential layout in Mysore with DTCP approval.",
   },
   {
     slug: "container-homes",
@@ -267,7 +271,7 @@ export const projects: Project[] = [
     summary:
       "A compact home built on a plot you already own. Quick to put up, with water, sewage and Wi-Fi-ready points.",
     description:
-      "Container homes are a separate offer from the plots: a small modern house for land you already hold. The picture is a concept of the finished home, not a completed house at Hebya. Specification, timeline and what the price includes are confirmed with the team.",
+      "Container homes are a separate offer from the plots: a small modern house for land you already hold. The picture is a concept of the finished home, not a completed house at Hebbya. Specification, timeline and what the price includes are confirmed with the team.",
     features: [
       "Designed for an existing plot",
       "Shorter construction time than a conventional house",

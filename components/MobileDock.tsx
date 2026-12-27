@@ -3,7 +3,7 @@
 import { company } from "@/lib/content";
 
 export function MobileDock() {
-  const text = encodeURIComponent("Hello, I would like to know more about Madhubana plots in Hebya.");
+  const text = encodeURIComponent("Hello, I would like to know more about Madhubana plots in Hebbya.");
   return (
     <div className="dock">
       <a className="btn" href={`tel:${company.phone}`}>

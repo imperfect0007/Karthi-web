@@ -6,7 +6,7 @@ const image = "/media/phase-3.jpg";
 export const homeSeo = {
   title: "Residential Plots in Mysore & Mysuru | Mysore Apt Realty",
   description:
-    "Buy residential and villa plots in Mysore at Madhubana, Hebya. Mysore Apt Realty offers DTCP layouts near Mysuru Airport, Ring Road and the Greater Mysuru boundary.",
+    "Buy residential and villa plots in Mysore at Madhubana, Hebbya. Mysore Apt Realty offers DTCP layouts near Mysuru Airport, Ring Road and the Greater Mysuru boundary.",
 };
 
 export function pageMeta({

@@ -15,7 +15,7 @@ const address = {
 
 const areaServed = [
   { "@type": "City", name: "Mysuru", alternateName: "Mysore" },
-  { "@type": "AdministrativeArea", name: "Hebya" },
+  { "@type": "AdministrativeArea", name: "Hebbya", alternateName: "Hebya" },
   { "@type": "AdministrativeArea", name: "Kadakola" },
   { "@type": "State", name: "Karnataka" },
 ];
@@ -45,6 +45,7 @@ export function siteGraph() {
         currenciesAccepted: "INR",
         address,
         hasMap: company.maps,
+        sameAs: company.social.map((profile) => profile.url),
         areaServed,
         keywords: mysoreKeywords.join(", "),
         knowsAbout: [
@@ -55,7 +56,7 @@ export function siteGraph() {
           "Gated community layouts",
           "DTCP approved layouts in Mysore",
           "Greater Mysuru City Corporation plots",
-          "Plots in Hebya and Kadakola",
+          "Plots in Hebbya and Kadakola",
           "Plots near Mysuru Airport and Ring Road",
           "Container homes in Mysore",
         ],
@@ -68,7 +69,7 @@ export function siteGraph() {
             "Buy a plot in Mysuru",
             "Residential plots in Mysore",
             "Villa plots in Mysuru",
-            "Plots for sale in Hebya, Mysore",
+            "Plots for sale in Hebbya, Mysore",
             "Plots near Mysuru Airport",
             "Plots near Mysore Ring Road",
             "GMCC plots in Mysore",
@@ -124,11 +125,11 @@ export function siteGraph() {
       {
         "@type": "Place",
         "@id": `${origin}/#madhubana`,
-        name: "Madhubana, Hebya",
-        description: "Residential and villa plots at Hebya, Mysuru, near the airport and Ring Road.",
+        name: "Madhubana, Hebbya",
+        description: "Residential and villa plots at Hebbya, Mysuru, near the airport and Ring Road.",
         address: {
           "@type": "PostalAddress",
-          addressLocality: "Hebya",
+          addressLocality: "Hebbya",
           addressRegion: "Karnataka",
           addressCountry: "IN",
         },
@@ -224,7 +225,7 @@ function offer(project: Project) {
 }
 
 export function projectListing(project: Project) {
-  const place = project.slug === "container-homes" ? "Mysuru" : "Hebya";
+  const place = project.slug === "container-homes" ? "Mysuru" : "Hebbya";
   return {
     "@type": "RealEstateListing",
     "@id": `${origin}/projects/${project.slug}#listing`,

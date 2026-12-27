@@ -1,6 +1,6 @@
 # Karthi-web
 
-Next.js site for Mysore Apt Realty & Infra Projects — Madhubana plots at Hebya, Mysuru.
+Next.js site for Mysore Apt Realty & Infra Projects — Madhubana plots at Hebbya, Mysuru.
 
 ```powershell
 npm install

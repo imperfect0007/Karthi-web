@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/seo";
 export const metadata: Metadata = pageMeta({
   title: "GMCC Plots in Mysore | Greater Mysuru City Corporation",
   description:
-    "What the Greater Mysuru City Corporation means for plot buyers in Mysore. Madhubana at Hebya sits in the expanded Mysuru boundary, near the airport and Ring Road.",
+    "What the Greater Mysuru City Corporation means for plot buyers in Mysore. Madhubana at Hebbya sits in the expanded Mysuru boundary, near the airport and Ring Road.",
   path: "/gmcc",
 });
 
@@ -20,7 +20,7 @@ export default function GmccPage() {
           path: "/gmcc",
           title: "GMCC Plots in Mysore | Greater Mysuru City Corporation",
           description:
-            "What the Greater Mysuru City Corporation means for plot buyers in Mysore. Madhubana at Hebya sits in the expanded Mysuru boundary, near the airport and Ring Road.",
+            "What the Greater Mysuru City Corporation means for plot buyers in Mysore. Madhubana at Hebbya sits in the expanded Mysuru boundary, near the airport and Ring Road.",
           crumbs: [
             { name: "Home", path: "/" },
             { name: "Greater Mysuru", path: "/gmcc" },

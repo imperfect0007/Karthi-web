@@ -37,7 +37,7 @@ export const metadata: Metadata = {
   },
   other: {
     "geo.region": "IN-KA",
-    "geo.placename": "Mysore, Mysuru, Hebya, Karnataka",
+    "geo.placename": "Mysore, Mysuru, Hebbya, Karnataka",
     "content-language": "en-IN",
   },
 };

@@ -40,7 +40,7 @@ export default function HomePage() {
             priority
             sizes="(max-width: 880px) 100vw, 58vw"
           />
-          <p className="hero-caption">Hebya · Mysuru</p>
+          <p className="hero-caption">Hebbya · Mysuru</p>
         </div>
       </section>
 
@@ -75,7 +75,7 @@ export default function HomePage() {
           <div className="section-head">
             <div>
               <p className="eyebrow">The corridor</p>
-              <h2>Why buyers look at Hebya.</h2>
+              <h2>Why buyers look at Hebbya.</h2>
             </div>
             <Link className="text-link" href="/gmcc">
               What GMCC means
@@ -153,7 +153,7 @@ export default function HomePage() {
             <div>
               <p className="eyebrow light">Site visit</p>
               <h2>Walk the layout before you decide.</h2>
-              <p>Call the Mysuru office or send a note. We will share what is available and a time to see Hebya.</p>
+              <p>Call the Mysuru office or send a note. We will share what is available and a time to see Hebbya.</p>
             </div>
             <Link className="btn btn-gold" href="/contact">
               Contact the team

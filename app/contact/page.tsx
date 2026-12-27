@@ -6,9 +6,9 @@ import { pageGraph } from "@/lib/schema";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Contact Mysore Apt Realty | Site Visit in Hebya, Mysore",
+  title: "Contact Mysore Apt Realty | Site Visit in Hebbya, Mysore",
   description:
-    "Call, WhatsApp or email Mysore Apt Realty in Saraswathipuram, Mysuru, to visit residential plots at Madhubana, Hebya. Near Mysore Airport and Ring Road.",
+    "Call, WhatsApp or email Mysore Apt Realty in Saraswathipuram, Mysuru, to visit residential plots at Madhubana, Hebbya. Near Mysore Airport and Ring Road.",
   path: "/contact",
 });
 
@@ -23,9 +23,9 @@ export default async function ContactPage({ searchParams }: Props) {
       <JsonLd
         data={pageGraph({
           path: "/contact",
-          title: "Contact Mysore Apt Realty | Site Visit in Hebya, Mysore",
+          title: "Contact Mysore Apt Realty | Site Visit in Hebbya, Mysore",
           description:
-            "Call, WhatsApp or email Mysore Apt Realty in Saraswathipuram, Mysuru, to visit residential plots at Madhubana, Hebya. Near Mysore Airport and Ring Road.",
+            "Call, WhatsApp or email Mysore Apt Realty in Saraswathipuram, Mysuru, to visit residential plots at Madhubana, Hebbya. Near Mysore Airport and Ring Road.",
           type: "ContactPage",
           crumbs: [
             { name: "Home", path: "/" },
@@ -37,7 +37,7 @@ export default async function ContactPage({ searchParams }: Props) {
         <div className="wrap">
           <p className="eyebrow">Contact</p>
           <h1>Find your place in Mysuru.</h1>
-          <p className="lede">Ask about a Madhubana plot, a container home, or a time to walk the site at Hebya.</p>
+          <p className="lede">Ask about a Madhubana plot, a container home, or a time to walk the site at Hebbya.</p>
         </div>
       </section>
       <section className="section">
@@ -69,7 +69,7 @@ export default async function ContactPage({ searchParams }: Props) {
                 <span>{company.hours}</span>
               </div>
             </div>
-            <p className="fine">The office is in the city. The plots are at Hebya. We will say which one a visit is for.</p>
+            <p className="fine">The office is in the city. The plots are at Hebbya. We will say which one a visit is for.</p>
           </div>
           <EnquiryForm projects={projects.map(({ slug, name }) => ({ slug, name }))} initialProject={known} />
         </div>

@@ -25,7 +25,7 @@ const principles = [
   },
   {
     title: "A desk in the city",
-    text: "The office is in Saraswathipuram, Mysuru. You can call, visit, and then see the site at Hebya.",
+    text: "The office is in Saraswathipuram, Mysuru. You can call, visit, and then see the site at Hebbya.",
   },
 ];
 
@@ -59,7 +59,7 @@ export default function AboutPage() {
           <div className="frame">
             <Image
               src="/media/phase-1.jpg"
-              alt="Delivered Madhubana Phase 1 layout at Hebya"
+              alt="Delivered Madhubana Phase 1 layout at Hebbya"
               width={1200}
               height={900}
               sizes="(max-width: 880px) 100vw, 50vw"
