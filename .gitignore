@@ -5,3 +5,6 @@ _live
 _site.md
 _gmcc.md
 _home.html
+
+.vercel
+*.tsbuildinfo

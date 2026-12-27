@@ -3,9 +3,18 @@ import { company, projects } from "@/lib/content";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = `https://${company.domain}`;
-  const paths = ["/", "/about", "/projects", "/gmcc", "/contact", ...projects.map((project) => `/projects/${project.slug}`)];
-  return paths.map((path) => ({
-    url: `${base}${path}`,
+  const pages = [
+    { path: "/", priority: 1, changeFrequency: "weekly" as const },
+    { path: "/projects", priority: 0.9, changeFrequency: "weekly" as const },
+    ...projects.map((project) => ({ path: `/projects/${project.slug}`, priority: 0.8, changeFrequency: "weekly" as const })),
+    { path: "/gmcc", priority: 0.7, changeFrequency: "monthly" as const },
+    { path: "/about", priority: 0.6, changeFrequency: "monthly" as const },
+    { path: "/contact", priority: 0.6, changeFrequency: "monthly" as const },
+  ];
+  return pages.map((page) => ({
+    url: `${base}${page.path}`,
     lastModified: new Date(),
+    changeFrequency: page.changeFrequency,
+    priority: page.priority,
   }));
 }

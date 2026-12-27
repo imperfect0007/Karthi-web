@@ -14,6 +14,7 @@ export type Project = {
   nearby?: string[];
   price?: string;
   priceNote?: string;
+  plotSizes?: { width: number; depth: number }[];
   layoutPlan?: string;
   video?: string;
   seoTitle: string;
@@ -24,7 +25,7 @@ export const company = {
   name: "Mysore Apt Realty & Infra Projects Pvt Ltd",
   shortName: "Mysore Apt Realty",
   tagline: "Building Tomorrow's Communities, Today.",
-  domain: "aptrealtyindia.com",
+  domain: "www.aptrealtyindia.com",
   email: "mailbhashyam@gmail.com",
   phone: "+919845120271",
   phoneDisplay: "+91 98451 20271",
@@ -36,11 +37,66 @@ export const company = {
   maps: "https://www.google.com/maps/search/?api=1&query=Saraswathipuram+Mysuru+570009",
 };
 
+export const mysoreKeywords = [
+  // Plot sizes people search for; not a statement of current stock.
+  "30x40 sites in Mysore",
+  "30*40 sites in Mysore",
+  "30x40 site for sale in Mysuru",
+  "30x40 plots in Mysore",
+  "30x50 sites in Mysore",
+  "30x50 plots in Mysuru",
+  "40x60 sites in Mysore",
+  "40x60 plots in Mysuru",
+  "20x30 sites in Mysore",
+  "1200 sq ft plots in Mysore",
+  "1500 sq ft plots in Mysore",
+  "2400 sq ft sites in Mysore",
+  // Property type, approvals and location.
+  "sites for sale in Mysore",
+  "sites for sale in Mysuru",
+  "plots for sale in Mysore",
+  "plots for sale in Mysuru",
+  "residential plots in Mysore",
+  "residential plots in Mysuru",
+  "residential sites in Mysuru",
+  "house sites in Mysore",
+  "villa plots in Mysore",
+  "villa plots in Mysuru",
+  "gated community plots in Mysore",
+  "buy a plot in Mysore",
+  "buy a site in Mysuru",
+  "land for sale in Mysore",
+  "open plots in Mysore",
+  "premium plots in Mysore",
+  "new layouts in Mysore",
+  "clear title plots in Mysore",
+  "DTCP approved plots in Mysore",
+  "DTCP approved layout in Mysuru",
+  "GMCC plots in Mysore",
+  "Greater Mysuru City Corporation plots",
+  "investment plots in Mysore",
+  "plot price per sq ft in Mysore",
+  "plots near Mysore Airport",
+  "plots near Mysuru Airport",
+  "plots near Mysore Ring Road",
+  "plots in Hebya Mysore",
+  "sites in Kadakola Mysore",
+  "plots in south Mysore",
+  "real estate in Mysore",
+  "real estate in Mysuru",
+  "property for sale in Mysore",
+  "real estate developers in Mysore",
+  "container homes in Mysore",
+  "Madhubana Hebya",
+  "Madhubana Phase 3 Serenity",
+  "Mysore Apt Realty",
+];
+
 export const home = {
   eyebrow: "Madhubana · Hebya, Mysuru",
   headline: "Own a piece of Mysuru’s future.",
   intro:
-    "Residential plots at Hebya, inside the Greater Mysuru boundary. A short drive from the airport and Ring Road, planned for people who want to build a home or hold land with a clear title.",
+    "Residential and villa plots in Mysore, at Hebya inside the Greater Mysuru boundary. A short drive from Mysuru Airport and the Ring Road, for a home or a clear-title holding.",
 };
 
 export const stats = [
@@ -110,7 +166,7 @@ export const projects: Project[] = [
     slug: "madhubana-phase-3-serenity",
     name: "Madhubana Phase 3 — Serenity",
     phase: "Phase 3",
-    status: "Now introducing",
+    status: "Ongoing",
     availability: "available",
     location: "Hebya, Mysuru",
     image: "/media/phase-3.jpg",
@@ -138,26 +194,26 @@ export const projects: Project[] = [
     priceNote:
       "Rate printed in the project brochure. Ask the team for the current price, available plot sizes and terms.",
     video: "/media/site-film.mp4",
-    seoTitle: "Madhubana Phase 3 Serenity | Villa plots in Hebya",
+    seoTitle: "Madhubana Phase 3 Serenity | Villa Plots in Hebya, Mysore",
     seoDescription:
-      "Gated villa plots at Madhubana Phase 3, Hebya, Mysuru, with concrete roads, underground power, water lines and a sewage treatment plant.",
+      "Gated villa plots for sale at Madhubana Phase 3, Hebya, Mysore. Near Mysuru Airport and Ring Road, with concrete roads, underground power and a sewage treatment plant.",
   },
   {
     slug: "madhubana-phase-2",
     name: "Madhubana Phase 2",
     phase: "Phase 2",
-    status: "Now selling",
-    availability: "available",
+    status: "Sold out",
+    availability: "completed",
     location: "Hebya, Mysuru",
-    image: "/media/phase-2-layout.png",
-    imageAlt: "Sanctioned layout drawing for Madhubana Phase 2 at Hebya",
-    imageFit: "contain",
+    image: "/media/phase-2.jpg",
+    imageAlt: "Aerial view of Madhubana Phase 2 at Hebya, with paved roads and marked plots",
     summary:
-      "Residential plots at Hebya with a DTCP-approved layout, clear title, and 30 ft and 40 ft roads.",
+      "Residential plots at Hebya with a DTCP-approved layout. This phase is sold out.",
     description:
-      "Phase 2 is the current plotted development at Hebya. The layout sits in the Greater Mysuru City Corporation area, with parks, avenue planting, underground drainage and a sanctioned plan you can read before you visit.",
+      "Phase 2 at Hebya is sold out. It was a DTCP-approved layout in the Greater Mysuru City Corporation area, with parks, avenue planting, underground drainage and 30 ft and 40 ft roads. The sanctioned plan is still here if you want to see how the layout was drawn.",
     features: [
       "Clear-title plots",
+      "Mostly 30×40 ft and 30×50 ft sites",
       "DTCP-approved layout",
       "Greater Mysuru City Corporation area",
       "Parks and avenue trees",
@@ -171,16 +227,21 @@ export const projects: Project[] = [
       "Sheshadripuram Engineering College",
       "Kadakola industrial area",
     ],
+    // From the sanctioned plan: 9.14 × 12.20 m and 9.14 × 15.24 m.
+    plotSizes: [
+      { width: 30, depth: 40 },
+      { width: 30, depth: 50 },
+    ],
     layoutPlan: "/media/phase-2-layout.png",
-    seoTitle: "Madhubana Phase 2 | Residential plots in Hebya",
+    seoTitle: "Madhubana Phase 2 | Residential Plots in Hebya, Mysore",
     seoDescription:
-      "DTCP-approved residential plots at Madhubana Phase 2, Hebya, Mysuru, near the airport, Ring Road and Kadakola.",
+      "Madhubana Phase 2 at Hebya, Mysore is sold out. DTCP-approved residential plots near Mysuru Airport, Ring Road and Kadakola.",
   },
   {
     slug: "madhubana-phase-1",
     name: "Madhubana Phase 1",
     phase: "Phase 1",
-    status: "Completed · Sold out",
+    status: "Sold out",
     availability: "completed",
     location: "Hebya, Mysuru",
     image: "/media/phase-1.jpg",
@@ -190,9 +251,9 @@ export const projects: Project[] = [
       "Phase 1 is the completed Madhubana layout at Hebya. It is the project the later phases follow: a DTCP-approved residential layout that has already been handed to buyers.",
     features: ["Delivered to buyers", "DTCP approved", "Layout amenities in place", "Fully sold"],
     nearby: ["Hebya, Mysuru", "Greater Mysuru City Corporation area"],
-    seoTitle: "Madhubana Phase 1 | Completed layout in Hebya",
+    seoTitle: "Madhubana Phase 1 | Completed Residential Layout in Mysore",
     seoDescription:
-      "Madhubana Phase 1 at Hebya, Mysuru is a completed, sold-out residential layout with DTCP approval.",
+      "Madhubana Phase 1 at Hebya, Mysuru is a completed, sold-out residential layout in Mysore with DTCP approval.",
   },
   {
     slug: "container-homes",
@@ -215,9 +276,9 @@ export const projects: Project[] = [
     ],
     price: "₹5–8 lakhs",
     priceNote: "Indicative range. Confirm the size, specification and inclusions before you decide.",
-    seoTitle: "Container homes | Mysore Apt Realty",
+    seoTitle: "Container Homes in Mysore | Mysore Apt Realty",
     seoDescription:
-      "Container homes for your own plot, from Mysore Apt Realty in Mysuru. Indicative range ₹5–8 lakhs.",
+      "Container homes for plots in Mysore and Mysuru, from Mysore Apt Realty. Indicative range ₹5–8 lakhs. Water, sewage and Wi-Fi-ready points.",
   },
 ];
 

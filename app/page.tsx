@@ -1,11 +1,23 @@
 import Image from "next/image";
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
 import { ProjectCard } from "@/components/ProjectCard";
 import { about, directors, home, locationFacts, projects, stats } from "@/lib/content";
+import { pageGraph, projectIndex } from "@/lib/schema";
+import { homeSeo } from "@/lib/seo";
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd
+        data={pageGraph({
+          path: "/",
+          title: homeSeo.title,
+          description: homeSeo.description,
+          crumbs: [{ name: "Home", path: "/" }],
+          extra: [projectIndex()],
+        })}
+      />
       <section className="hero">
         <div className="hero-copy">
           <p className="eyebrow light">{home.eyebrow}</p>
@@ -48,7 +60,7 @@ export default function HomePage() {
               <p className="eyebrow">Projects</p>
               <h2>Madhubana, phase by phase.</h2>
             </div>
-            <p className="lede">A delivered layout, plots on sale now, a new gated phase, and homes for land you already own.</p>
+            <p className="lede">Phase 1 and Phase 2 are sold out. Phase 3 is the new gated release, and container homes are for land you already own.</p>
           </div>
           <div className="cards two">
             {projects.map((project) => (

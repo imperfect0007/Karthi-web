@@ -1,8 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/JsonLd";
 import { ProjectCard } from "@/components/ProjectCard";
 import { company, projectBySlug, projects } from "@/lib/content";
+import { pageGraph, projectListing, videoObject } from "@/lib/schema";
+import { pageMeta } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -13,12 +16,14 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = projectBySlug(slug);
-  if (!project) return { title: "Project" };
-  return {
+  if (!project) return { title: "Project in Mysore" };
+  return pageMeta({
     title: project.seoTitle,
     description: project.seoDescription,
-    openGraph: { images: [project.image] },
-  };
+    path: `/projects/${project.slug}`,
+    ogImage: project.image,
+    keywords: [project.name, project.location.replace(",", ""), "plots in Mysore", "plots in Mysuru"],
+  });
 }
 
 export default async function ProjectPage({ params }: Props) {
@@ -27,8 +32,23 @@ export default async function ProjectPage({ params }: Props) {
   if (!project) notFound();
   const others = projects.filter((item) => item.slug !== project.slug).slice(0, 2);
 
+  const film = videoObject(project);
   return (
     <article>
+      <JsonLd
+        data={pageGraph({
+          path: `/projects/${project.slug}`,
+          title: project.seoTitle,
+          description: project.seoDescription,
+          image: project.image,
+          crumbs: [
+            { name: "Home", path: "/" },
+            { name: "Projects", path: "/projects" },
+            { name: project.name, path: `/projects/${project.slug}` },
+          ],
+          extra: film ? [projectListing(project), film] : [projectListing(project)],
+        })}
+      />
       <section className="section" style={{ paddingTop: 28 }}>
         <div className="wrap detail">
           <div className={project.imageFit === "contain" ? "detail-photo is-plan" : "detail-photo"}>

@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
 import { about, directors } from "@/lib/content";
+import { pageGraph, peopleGraph } from "@/lib/schema";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata: Metadata = pageMeta({
+  title: "About Mysore Apt Realty | Plot Developers in Mysuru",
   description:
-    "Mysore Apt Realty & Infra Projects Pvt Ltd is a Mysuru land developer founded in 2025. Directors Srinivas Bhashyam and Chandrashekar Sharma.",
-};
+    "Mysore Apt Realty & Infra Projects Pvt Ltd develops residential plots in Mysore. Founded in Mysuru in 2025. Directors Srinivas Bhashyam and Chandrashekar Sharma.",
+  path: "/about",
+  ogImage: "/media/phase-1.jpg",
+});
 
 const principles = [
   {
@@ -27,6 +32,21 @@ const principles = [
 export default function AboutPage() {
   return (
     <>
+      <JsonLd
+        data={pageGraph({
+          path: "/about",
+          title: "About Mysore Apt Realty | Plot Developers in Mysuru",
+          description:
+            "Mysore Apt Realty & Infra Projects Pvt Ltd develops residential plots in Mysore. Founded in Mysuru in 2025. Directors Srinivas Bhashyam and Chandrashekar Sharma.",
+          image: "/media/phase-1.jpg",
+          type: "AboutPage",
+          crumbs: [
+            { name: "Home", path: "/" },
+            { name: "About", path: "/about" },
+          ],
+          extra: peopleGraph(),
+        })}
+      />
       <section className="page-hero">
         <div className="wrap">
           <p className="eyebrow">{about.eyebrow}</p>

@@ -1,11 +1,16 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/JsonLd";
 import { EnquiryForm } from "@/components/EnquiryForm";
 import { company, projects } from "@/lib/content";
+import { pageGraph } from "@/lib/schema";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description: "Call, WhatsApp or email Mysore Apt Realty to plan a visit to Madhubana at Hebya, Mysuru.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Contact Mysore Apt Realty | Site Visit in Hebya, Mysore",
+  description:
+    "Call, WhatsApp or email Mysore Apt Realty in Saraswathipuram, Mysuru, to visit residential plots at Madhubana, Hebya. Near Mysore Airport and Ring Road.",
+  path: "/contact",
+});
 
 type Props = { searchParams: Promise<{ project?: string }> };
 
@@ -15,6 +20,19 @@ export default async function ContactPage({ searchParams }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={pageGraph({
+          path: "/contact",
+          title: "Contact Mysore Apt Realty | Site Visit in Hebya, Mysore",
+          description:
+            "Call, WhatsApp or email Mysore Apt Realty in Saraswathipuram, Mysuru, to visit residential plots at Madhubana, Hebya. Near Mysore Airport and Ring Road.",
+          type: "ContactPage",
+          crumbs: [
+            { name: "Home", path: "/" },
+            { name: "Contact", path: "/contact" },
+          ],
+        })}
+      />
       <section className="page-hero">
         <div className="wrap">
           <p className="eyebrow">Contact</p>

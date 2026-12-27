@@ -1,16 +1,32 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
 import { gmcc } from "@/lib/content";
+import { pageGraph } from "@/lib/schema";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Greater Mysuru City Corporation",
+export const metadata: Metadata = pageMeta({
+  title: "GMCC Plots in Mysore | Greater Mysuru City Corporation",
   description:
-    "What GMCC means for Madhubana at Hebya: the expanded Mysuru municipal boundary, and what to confirm before you buy a plot.",
-};
+    "What the Greater Mysuru City Corporation means for plot buyers in Mysore. Madhubana at Hebya sits in the expanded Mysuru boundary, near the airport and Ring Road.",
+  path: "/gmcc",
+});
 
 export default function GmccPage() {
   return (
     <>
+      <JsonLd
+        data={pageGraph({
+          path: "/gmcc",
+          title: "GMCC Plots in Mysore | Greater Mysuru City Corporation",
+          description:
+            "What the Greater Mysuru City Corporation means for plot buyers in Mysore. Madhubana at Hebya sits in the expanded Mysuru boundary, near the airport and Ring Road.",
+          crumbs: [
+            { name: "Home", path: "/" },
+            { name: "Greater Mysuru", path: "/gmcc" },
+          ],
+        })}
+      />
       <section className="page-hero">
         <div className="wrap">
           <p className="eyebrow">{gmcc.eyebrow}</p>
@@ -29,8 +45,8 @@ export default function GmccPage() {
             ))}
           </div>
           <div className="actions">
-            <Link className="btn" href="/projects/madhubana-phase-2">
-              See Phase 2
+            <Link className="btn" href="/projects/madhubana-phase-3-serenity">
+              See Phase 3
             </Link>
             <Link className="btn btn-line" href="/contact">
               Ask about a plot

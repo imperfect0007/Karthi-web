@@ -51,8 +51,8 @@ export function Header() {
         <Link className="brand" href="/">
           <img className="brand-mark" src="/media/logo.png" alt="" />
           <span>
-            <strong>Mysore Apt Realty</strong>
-            <small>Infra Projects</small>
+            <strong>{company.shortName}</strong>
+            <small>& Infra Projects Pvt Ltd</small>
           </span>
         </Link>
         <nav className="nav-desktop" aria-label="Primary">
@@ -66,13 +66,14 @@ export function Header() {
           </a>
         </nav>
         <button
-          className="menu-btn"
+          className={open ? "menu-btn is-open" : "menu-btn"}
           type="button"
           aria-expanded={open}
           aria-controls="mobile-nav"
+          aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((value) => !value)}
         >
-          {open ? "Close" : "Menu"}
+          <span className="menu-lines" />
         </button>
       </div>
       <nav id="mobile-nav" className={open ? "nav-panel is-open" : "nav-panel"} aria-label="Mobile" hidden={!open}>
