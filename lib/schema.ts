@@ -6,7 +6,7 @@ const websiteId = `${origin}/#website`;
 
 const address = {
   "@type": "PostalAddress",
-  streetAddress: "CH16, 4th Main, 5th Cross, Saraswathipuram",
+  streetAddress: "Ground Floor, Prashanth Plaza, 4th Main Road, Saraswathipuram",
   addressLocality: "Mysuru",
   addressRegion: "Karnataka",
   postalCode: "570009",

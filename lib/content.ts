@@ -33,9 +33,9 @@ export const company = {
   secondaryPhone: "+919845241555",
   secondaryPhoneDisplay: "+91 98452 41555",
   whatsapp: "919845120271",
-  address: "CH16, 4th Main, 5th Cross, Saraswathipuram, Mysuru, Karnataka 570009",
+  address: "Ground Floor, Prashanth Plaza, 4th Main Road, Saraswathipuram, Mysuru, Karnataka 570009",
   hours: "Monday–Saturday, 9:00 am–6:00 pm",
-  maps: "https://www.google.com/maps/search/?api=1&query=Saraswathipuram+Mysuru+570009",
+  maps: "https://maps.google.com/?cid=4859074949778799528",
   social: [
     { name: "Instagram", url: "https://www.instagram.com/mysoreaptrealtyinfraprojects/" },
     { name: "Facebook", url: "https://www.facebook.com/people/Mysore-Apt-Realty-Infra-Projects-Pvt-Ltd/61597270642295/" },
