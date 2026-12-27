@@ -305,8 +305,9 @@ export function videoObject(project: Project) {
     name: `${project.name} site film`,
     description: project.summary,
     thumbnailUrl: abs(project.image),
-    contentUrl: abs(project.video),
-    embedUrl: `${origin}/projects/${project.slug}`,
+    contentUrl: abs(project.video.src),
+    uploadDate: project.video.uploadDate,
+    duration: project.video.duration,
   };
 }
 

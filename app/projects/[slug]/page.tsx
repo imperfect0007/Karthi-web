@@ -100,7 +100,7 @@ export default async function ProjectPage({ params }: Props) {
               <div style={{ marginTop: 22 }}>
                 <h2>Walk the site</h2>
                 <video className="film" controls playsInline preload="metadata" poster={project.image}>
-                  <source src={project.video} type="video/mp4" />
+                  <source src={project.video.src} type="video/mp4" />
                 </video>
               </div>
             ) : null}

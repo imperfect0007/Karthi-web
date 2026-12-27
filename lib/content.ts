@@ -17,7 +17,7 @@ export type Project = {
   priceNote?: string;
   plotSizes?: { width: number; depth: number }[];
   layoutPlan?: string;
-  video?: string;
+  video?: { src: string; uploadDate: string; duration: string };
   seoTitle: string;
   seoDescription: string;
 };
@@ -205,7 +205,12 @@ export const projects: Project[] = [
       { width: 30, depth: 50 },
       { width: 40, depth: 60 },
     ],
-    video: "/media/site-film.mp4",
+    video: {
+      src: "/media/site-film.mp4",
+      // When the film first went live on the site.
+      uploadDate: "2026-12-08T17:46:00+05:30",
+      duration: "PT55S",
+    },
     seoTitle: "Madhubana Phase 3 Serenity | Villa Plots in Hebbya, Mysore",
     seoDescription:
       "Gated 30x40, 30x50 and 40x60 ft villa plots for sale at Madhubana Phase 3, Hebbya, Mysore. Near Mysuru Airport and Ring Road, with concrete roads.",
