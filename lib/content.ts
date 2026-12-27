@@ -181,6 +181,7 @@ export const projects: Project[] = [
       "Phase 3 is the new Madhubana release: villa plots in a gated layout at Hebbya. The plan pairs a quiet residential setting with the services a plot needs before construction starts — roads, power, water and sewage.",
     features: [
       "Gated community of villa plots",
+      "30×40 ft, 30×50 ft and 40×60 ft plot sizes",
       "Concrete internal roads",
       "Underground electrical cabling",
       "Overhead water tanks and UPVC water lines",
@@ -196,11 +197,16 @@ export const projects: Project[] = [
     ],
     price: "₹2,650 per sq. ft.",
     priceNote:
-      "Rate printed in the project brochure. Ask the team for the current price, available plot sizes and terms.",
+      "Rate printed in the project brochure. Ask the team for the current price, which plots are available and terms.",
+    plotSizes: [
+      { width: 30, depth: 40 },
+      { width: 30, depth: 50 },
+      { width: 40, depth: 60 },
+    ],
     video: "/media/site-film.mp4",
     seoTitle: "Madhubana Phase 3 Serenity | Villa Plots in Hebbya, Mysore",
     seoDescription:
-      "Gated villa plots for sale at Madhubana Phase 3, Hebbya, Mysore. Near Mysuru Airport and Ring Road, with concrete roads, underground power and a sewage treatment plant.",
+      "Gated 30x40, 30x50 and 40x60 ft villa plots for sale at Madhubana Phase 3, Hebbya, Mysore. Near Mysuru Airport and Ring Road, with concrete roads.",
   },
   {
     slug: "madhubana-phase-2",

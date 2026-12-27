@@ -52,6 +52,7 @@ export function siteGraph() {
           "Residential plots and house sites in Mysore",
           "30x40 sites in Mysore",
           "30x50 sites in Mysore",
+          "40x60 sites in Mysore",
           "Villa plots in Mysuru",
           "Gated community layouts",
           "DTCP approved layouts in Mysore",
