@@ -1,3 +1,4 @@
+import type { Post } from "@/lib/blog";
 import { company, directors, mysoreKeywords, projects, type Project } from "@/lib/content";
 
 export const origin = `https://${company.domain}`;
@@ -285,6 +286,23 @@ export function faqGraph(faqs: { question: string; answer: string }[]) {
       name: faq.question,
       acceptedAnswer: { "@type": "Answer", text: faq.answer },
     })),
+  };
+}
+
+export function blogPosting(post: Post) {
+  const url = `${origin}/blog/${post.slug}`;
+  return {
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    headline: post.title,
+    description: post.description,
+    image: `${origin}/media/phase-3.jpg`,
+    datePublished: post.published,
+    dateModified: post.published,
+    inLanguage: "en-IN",
+    author: { "@type": "Organization", "@id": orgId, name: company.name, url: origin },
+    publisher: { "@id": orgId },
+    mainEntityOfPage: { "@id": `${url}#webpage` },
   };
 }
 
