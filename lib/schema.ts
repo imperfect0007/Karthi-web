@@ -91,7 +91,7 @@ export function siteGraph() {
         openingHoursSpecification: {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-          opens: "09:00",
+          opens: "09:30",
           closes: "19:00",
         },
         contactPoint: [

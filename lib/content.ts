@@ -34,7 +34,7 @@ export const company = {
   secondaryPhoneDisplay: "+91 98452 41555",
   whatsapp: "919845120271",
   address: "Ground Floor, Prashanth Plaza, 4th Main Road, Saraswathipuram, Mysuru, Karnataka 570009",
-  hours: "Monday–Saturday, 9:00 am–7:00 pm",
+  hours: "Monday–Saturday, 9:30 am–7:00 pm",
   maps: "https://maps.google.com/?cid=4859074949778799528",
   social: [
     { name: "Instagram", url: "https://www.instagram.com/mysoreaptrealtyinfraprojects/" },
